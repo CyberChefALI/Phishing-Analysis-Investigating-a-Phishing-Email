@@ -44,4 +44,7 @@ Investigate and answer the following:
 
 ## TASK - 5 ( Is the sender IP blacklisted? (Check using AbuseIPDB or VirusTotal – Answer Yes/No)  ) 
        YES
-       <img width="1920" height="1020" alt="Captures - File Explorer 30_11_2026 11_46_15" src="https://github.com/user-attachments/assets/4d442e99-ae41-4d86-b83a-e86ae096ae4d" />
+
+       <img width="1920" height="1020" alt="Captures - File Explorer 30_11_2026 11_46_15" src="https://github.com/user-attachments/assets/6e2c4ab9-c866-4ea6-81cc-04dfb0949da6" />
+
+       
