@@ -55,3 +55,18 @@ FAIL
 ## TASK - 7 ( What is one suspicious URL or link found in the email body? )
 <img width="1920" height="1020" alt="Photos 30_11_2026 11_59_47" src="https://github.com/user-attachments/assets/1dac168d-dd51-48af-9794-17aaf475d03d" />
 
+## What You Will Learn
+
+
+
+* Find out where an email actually came from
+
+* Check whether domains and IP addresses are trustworthy
+
+* Spot how attackers fake sender details (spoofing)
+
+* Catch phishing emails by examining both the hidden headers and visible message content
+
+
+Project Created By
+## CYBERCHEFALI
