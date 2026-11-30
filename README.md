@@ -52,6 +52,6 @@ FAIL
 
 <img width="1920" height="1020" alt="Editing Phishing-Analysis-Investigating-a-Phishing-Email_README md at main · CyberChefALI_Phishing-Analysis-Investigating-a-Phishing-Email and 5 more pages - Personal - Microsoft​ Edge 30_11_2026 11_56_22" src="https://github.com/user-attachments/assets/5b24bf14-faa9-48f8-b155-5db9964f6a12" />
 
+## TASK - 7 ( What is one suspicious URL or link found in the email body? )
+<img width="1920" height="1020" alt="Photos 30_11_2026 11_59_47" src="https://github.com/user-attachments/assets/1dac168d-dd51-48af-9794-17aaf475d03d" />
 
-
-       
