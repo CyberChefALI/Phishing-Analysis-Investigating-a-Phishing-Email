@@ -47,4 +47,11 @@ Investigate and answer the following:
 
        <img width="1920" height="1020" alt="1" src="https://github.com/user-attachments/assets/1df3c7f6-15ea-43ce-8965-185dfb15170d" />
 
+## TASK - 6 ( What is the result of SPF authentication? (Pass / Fail / Neutral) )
+FAIL 
+
+<img width="1920" height="1020" alt="Editing Phishing-Analysis-Investigating-a-Phishing-Email_README md at main · CyberChefALI_Phishing-Analysis-Investigating-a-Phishing-Email and 5 more pages - Personal - Microsoft​ Edge 30_11_2026 11_56_22" src="https://github.com/user-attachments/assets/5b24bf14-faa9-48f8-b155-5db9964f6a12" />
+
+
+
        
